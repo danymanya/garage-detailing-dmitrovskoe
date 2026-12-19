@@ -28,3 +28,5 @@
   .hero .hero-art{height:74%}
   .hero .hero-art::after{background:linear-gradient(0deg,#0d0e0e 0%,#0d0e0e55 29%,#0d0e0e12 100%)}
 }
+
+.garage-brand img{width:128px;filter:url(#garage-mono);clip-path:polygon(5% 0,95% 0,96% 18%,92% 43%,92% 86%,10% 86%,5% 77%,4% 24%)}@media(max-width:600px){.garage-brand img{width:92px}}
