@@ -23,4 +23,8 @@
 /* Keep the hero actions above the fixed mobile contact bar. */
 @media(max-width:740px){.hero .hero-body{padding-bottom:calc(80px + env(safe-area-inset-bottom))}}
 
-.garage-brand{display:flex;align-items:center;justify-content:center;flex:none}.garage-brand img{display:block;width:52px;height:auto;max-height:54px;object-fit:contain;border-radius:10px}@media(max-width:600px){.garage-brand img{width:43px;max-height:45px}}
+.garage-brand{display:flex;align-items:center;justify-content:center;flex:none}.garage-brand img{display:block;width:151px;height:auto;object-fit:contain;clip-path:polygon(5% 0,95% 0,100% 20%,100% 77%,92% 91%,8% 91%,0 77%,0 20%)}@media(max-width:600px){.garage-brand img{width:107px}}
+@media(max-width:600px){
+  .hero .hero-art{height:74%}
+  .hero .hero-art::after{background:linear-gradient(0deg,#0d0e0e 0%,#0d0e0e55 29%,#0d0e0e12 100%)}
+}
